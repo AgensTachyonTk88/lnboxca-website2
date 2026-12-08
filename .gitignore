@@ -1,5 +1,18 @@
-# Object file
-*.o
+# 系統暫存檔
+.DS_Store
+Thumbs.db
 
-# Ada Library Information
-*.ali
+# 編輯器設定
+.vscode/
+.idea/
+
+# 環境設定與機密資料
+.env
+.env.local
+
+# 暫存檔案
+*.log
+*.tmp
+
+# 依賴套件
+node_modules/
